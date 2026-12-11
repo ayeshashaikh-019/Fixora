@@ -1,0 +1,16 @@
+{
+  "name": "fixora-smart-complaint-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fixora - a real-time, RBAC-powered community complaint management system",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": { "node": ">=20.0.0" }
+}
